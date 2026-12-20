@@ -4,7 +4,7 @@
 
 「サイコロを振りたい」「近くの観光スポットを一覧で見たい」のように頼むと、Claude がグラス用のプログラム（HTML と JavaScript）を書き、動かして確かめ、直してから完成させます。できたものは、そのままグラスで使えます。
 
-sabase（https://github.com/takashicompany/sabase ）と組み合わせて使います。sabase は、HTML と JavaScript で書いたページから SABERA のグラスを操作できるようにするライブラリです。
+[sabase](https://github.com/takashicompany/sabase)と組み合わせて使います。sabase は、HTML と JavaScript で書いたページから SABERA のグラスを操作できるようにするライブラリです。
 
 jig.jp・Anthropic 公式のものではありません。
 
